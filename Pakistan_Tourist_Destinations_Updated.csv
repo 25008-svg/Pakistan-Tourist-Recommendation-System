@@ -1,0 +1,70 @@
+﻿place_id,_key,category,district,budget_low,budget_medium,budget_high,best_season,interests,family_friendly,accessibility,recommended_days
+1,Ansoo Lake,Lake,Khyber Pakhtunkhwa,6000,14000,30000,Summer;Autumn,Nature;Adventure;Trekking;Photography,No,Difficult,3
+2,Astola Island,Island,Balochistan,9000,20000,40000,Winter;Spring,Beach;Nature;Camping;Photography;Adventure,No,Difficult,2
+3,Attabad Lake,Lake,Gilgit−Baltistan,5000,12000,28000,Spring;Summer;Autumn,Nature;Boating;Photography;Adventure,Yes,Moderate,2
+4,Badshahi Mosque,Mosque,Punjab,2500,6000,15000,Winter;Spring;Autumn,History;Architecture;Culture;Photography,Yes,Easy,1
+5,Baltoro Glacier,Mountainous,Gilgit−Baltistan,25000,50000,100000,Summer,Adventure;Trekking;Mountaineering;Nature;Photography,No,Difficult,14
+6,Bhurban,Hill Station,Punjab,5000,12000,30000,Spring;Summer;Autumn,Nature;Relaxation;Family;Photography,Yes,Easy,2
+7,Bruti waterfall Islamabad,Waterfall,Islamabad,1500,4000,10000,Spring;Summer;Autumn,Nature;Hiking;Picnic;Adventure,Yes,Moderate,1
+8,Concordia,Mountainous,Gilgit−Baltistan,25000,50000,100000,Summer,Adventure;Trekking;Mountaineering;Nature;Photography,No,Difficult,14
+9,Deosai National Park,National Park,Gilgit−Baltistan,10000,22000,45000,Summer,Nature;Wildlife;Camping;Photography;Adventure,No,Difficult,3
+10,Derawar Fort,Fort,Punjab,4000,9000,20000,Winter;Spring;Autumn,History;Architecture;Culture;Photography,Yes,Moderate,1
+11,Dhanni Waterfall,Waterfall,Azad Kashmir,2500,6000,14000,Spring;Summer;Autumn,Nature;Hiking;Photography;Picnic,Yes,Moderate,1
+12,Emperor's Mosque,Mosque,Punjab,2500,6000,15000,Winter;Spring;Autumn,History;Architecture;Culture;Photography,Yes,Easy,1
+13,Fairy Meadows,National Park,Gilgit−Baltistan,10000,25000,50000,Summer;Autumn,Nature;Trekking;Camping;Adventure;Photography,No,Difficult,3
+14,Faisal Mosque,Mosque,Islamabad,2000,5000,12000,Winter;Spring;Autumn,Architecture;Culture;Photography;Family,Yes,Easy,1
+15,Farphu Waterfall,Waterfall,Gilgit−Baltistan,6000,14000,30000,Summer,Nature;Hiking;Adventure;Photography,No,Difficult,2
+16,Gawadar,Coastal,Balochistan,6000,14000,30000,Winter;Spring,Beach;Nature;Photography;Relaxation,Yes,Moderate,3
+17,Gojal Valley,Valley,Gilgit−Baltistan,7000,16000,35000,Spring;Summer;Autumn,Nature;Culture;Adventure;Photography;Trekking,Yes,Moderate,3
+18,Gorakh Hill,Hill Station,Sindh,5000,12000,25000,Winter;Spring;Autumn,Nature;Camping;Hiking;Photography;Adventure,No,Difficult,2
+19,Gulpur Mahuli waterfalls,Waterfall,Azad Kashmir,3000,7000,16000,Spring;Summer;Autumn,Nature;Hiking;Photography;Picnic,Yes,Moderate,1
+20,Hingol National Park,National Park,Balochistan,7000,16000,35000,Winter;Spring,Nature;Wildlife;Geology;Photography;Adventure,No,Difficult,2
+21,Hunza Valley,Valley,Gilgit−Baltistan,7000,16000,35000,Spring;Summer;Autumn,Nature;Culture;History;Trekking;Photography,Yes,Moderate,4
+22,Indus Kohistan,Mountainous,Khyber Pakhtunkhwa,7000,16000,35000,Summer,Nature;Adventure;Trekking;Photography,No,Difficult,3
+23,Jahaz Banda Kumrat Valley,Waterfall,Khyber Pakhtunkhwa,7000,16000,35000,Summer,Nature;Trekking;Camping;Adventure;Photography,No,Difficult,3
+24,Kalam Valley,Valley,Khyber Pakhtunkhwa,5000,12000,28000,Spring;Summer;Autumn,Nature;Family;Trekking;Photography;Relaxation,Yes,Moderate,3
+25,Kalash,Valley,Khyber Pakhtunkhwa,7000,16000,35000,Spring;Summer;Autumn,Culture;Festivals;History;Nature;Photography,Yes,Moderate,3
+26,Kanhatti Gardens,Waterfall,Punjab,2500,6000,14000,Spring;Autumn,Nature;Gardens;Picnic;Family;Photography,Yes,Easy,1
+27,Karambar Lake,Lake,Khyber Pakhtunkhwa,12000,28000,55000,Summer,Nature;Trekking;Adventure;Camping;Photography,No,Difficult,7
+28,Katasraj temple,Temple,Punjab,3000,7000,16000,Winter;Spring;Autumn,History;Religion;Architecture;Culture;Photography,Yes,Easy,1
+29,Khewra Salt Mine,Mine,Punjab,3000,7000,16000,All year,Nature;Education;Family;Geology;Photography,Yes,Easy,1
+30,Kiwai Kaghan,Waterfall,Khyber Pakhtunkhwa,4000,9000,20000,Spring;Summer;Autumn,Nature;Waterfall;Family;Picnic;Photography,Yes,Easy,1
+31,Lahore Fort,Fort,Punjab,3000,7000,16000,Winter;Spring;Autumn,History;Architecture;Culture;Photography,Yes,Easy,1
+32,Lake Saif-ul-Malook,Lake,Khyber Pakhtunkhwa,5000,12000,28000,Summer;Autumn,Nature;Boating;Adventure;Photography;Trekking,Yes,Moderate,2
+33,Lasbela Beach,Coastal,Balochistan,5000,12000,25000,Winter;Spring,Beach;Nature;Relaxation;Photography,Yes,Moderate,2
+34,Mahodand Waterfall,Waterfall,Khyber Pakhtunkhwa,6000,14000,30000,Summer,Nature;Waterfall;Boating;Adventure;Photography,Yes,Moderate,2
+35,Malam Jabba,Hill Station,Khyber Pakhtunkhwa,6000,15000,35000,Winter;Spring;Summer,Adventure;Skiing;Nature;Family;Photography,Yes,Easy,2
+36,Manthoka Waterfall,Waterfall,Gilgit-Baltistan,5000,12000,26000,Summer,Nature;Waterfall;Photography;Picnic,Yes,Moderate,1
+37,Masjid Wazir Khan,Mosque,Punjab,2500,6000,15000,Winter;Spring;Autumn,History;Architecture;Culture;Photography,Yes,Easy,1
+38,Matiltan,Valley,Khyber Pakhtunkhwa,5000,12000,28000,Spring;Summer;Autumn,Nature;Trekking;Adventure;Photography,No,Moderate,2
+39,Minar-e-Pakistan,Monument,Punjab,2000,5000,12000,Winter;Spring;Autumn,History;Culture;Architecture;Family;Photography,Yes,Easy,1
+40,Mohatta Palace,Museum,Sindh,3000,7000,16000,Winter;Spring,History;Museum;Architecture;Culture;Photography,Yes,Easy,1
+41,Mohenjo-daro,Valley,Sindh,5000,12000,26000,Winter;Spring,History;Archaeology;Culture;Education;Photography,Yes,Moderate,1
+42,Moola Chotok,Waterfall,Balochistan,7000,16000,35000,Winter;Spring,Nature;Waterfall;Adventure;Photography;Hiking,No,Difficult,2
+43,Naltar lake,Lake,Gilgit-Baltistan,7000,16000,35000,Spring;Summer;Autumn,Nature;Boating;Trekking;Photography;Adventure,Yes,Moderate,2
+44,Narh waterfall,Waterfall,Punjab,2500,6000,14000,Spring;Summer;Autumn,Nature;Waterfall;Hiking;Picnic;Photography,Yes,Moderate,1
+45,Neela Sandh Waterfall Kotli Sattian,Waterfall,Punjab,2500,6000,14000,Spring;Summer;Autumn,Nature;Waterfall;Picnic;Hiking;Photography,Yes,Moderate,1
+46,Neelam Valley,Valley,Azad Kashmir,6000,14000,30000,Spring;Summer;Autumn,Nature;Valleys;Family;Trekking;Photography,Yes,Moderate,4
+47,Noori de Than Waterfall Jabri,Waterfall,Khyber Pakhtunkhwa,3000,7000,16000,Spring;Summer;Autumn,Nature;Waterfall;Hiking;Adventure;Photography,No,Difficult,1
+48,Pakistan Air Force Museum,Museum,Sindh,2500,6000,14000,All year,Museum;History;Education;Family;Aviation,Yes,Easy,1
+49,Pakistan Monument,Monument,Islamabad,2000,5000,12000,Winter;Spring;Autumn,History;Culture;Architecture;Family;Photography,Yes,Easy,1
+50,Panjpeer Rocks,Mountainous,Islamabad,4000,9000,20000,Spring;Summer;Autumn,Nature;Hiking;Adventure;Photography;Trekking,No,Difficult,1
+51,Pattan,Mountainous,Khyber Pakhtunkhwa,5000,12000,26000,Spring;Summer;Autumn,Nature;Adventure;Culture;Photography,No,Moderate,2
+52,Pir Sohawa,Resort,Islamabad,2500,6000,15000,All year,Nature;Food;Family;Photography;Relaxation,Yes,Easy,1
+53,Rama Lake,Lake,Gilgit-Baltistan,7000,16000,35000,Summer;Autumn,Nature;Trekking;Camping;Photography;Adventure,No,Moderate,2
+54,Ratti Galli Waterfall,Waterfall,Azad Kashmir,7000,16000,35000,Summer,Nature;Waterfall;Trekking;Adventure;Photography,No,Difficult,2
+55,Rawalakot,Valley,Azad Kashmir,4000,9000,20000,Spring;Summer;Autumn,Nature;Family;Relaxation;Photography;Hiking,Yes,Easy,2
+56,Rohtas Fort,Fort,Punjab,3000,7000,16000,Winter;Spring;Autumn,History;Architecture;Culture;Photography,Yes,Easy,1
+57,Rush Lake,Lake,Gilgit-Baltistan,12000,28000,55000,Summer,Nature;Trekking;Camping;Adventure;Photography,No,Difficult,6
+58,Sajjikot Waterfall Havelian,Waterfall,Khyber Pakhtunkhwa,3000,7000,16000,Spring;Summer;Autumn,Nature;Waterfall;Hiking;Picnic;Photography,Yes,Moderate,1
+59,Satpara Lake,Lake,Gilgit-Baltistan,5000,12000,28000,Spring;Summer;Autumn,Nature;Boating;Photography;Family;Adventure,Yes,Moderate,1
+60,Shalamar Bagh,National Park,Punjab,2500,6000,15000,Winter;Spring;Autumn,History;Gardens;Architecture;Family;Photography,Yes,Easy,1
+61,Shangrila resort,Resort,Gilgit-Baltistan,7000,16000,35000,Spring;Summer;Autumn,Nature;Relaxation;Family;Photography;Boating,Yes,Easy,2
+62,Shumber Waterfalls,Waterfall,Islamabad,2000,5000,12000,Spring;Summer;Autumn,Nature;Waterfall;Hiking;Picnic;Photography,Yes,Moderate,1
+63,Skardu,Valley,Gilgit-Baltistan,7000,16000,35000,Spring;Summer;Autumn,Nature;Culture;Adventure;Photography;Trekking,Yes,Moderate,4
+64,Sonmiani Beach,Coastal,Balochistan,5000,12000,25000,Winter;Spring,Beach;Nature;Relaxation;Camping;Photography,Yes,Moderate,2
+65,Taxila Museum,Museum,Punjab,3000,7000,16000,Winter;Spring;Autumn,History;Archaeology;Museum;Education;Culture,Yes,Easy,1
+66,Thal Desert,Desert,Punjab,5000,12000,25000,Winter;Spring,Desert;Nature;Culture;Photography;Adventure,No,Moderate,2
+67,The Lahore Museum,Museum,Punjab,3000,7000,16000,Winter;Spring;Autumn,History;Museum;Art;Education;Culture,Yes,Easy,1
+68,Umbrella Waterfall Poona,Waterfall,Khyber Pakhtunkhwa,3000,7000,16000,Spring;Summer;Autumn,Nature;Waterfall;Hiking;Adventure;Photography,No,Moderate,1
+69,West Bay Beach,Coastal,Balochistan,5000,12000,25000,Winter;Spring,Beach;Nature;Relaxation;Photography,Yes,Moderate,2
